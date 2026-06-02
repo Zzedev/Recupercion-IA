@@ -17,9 +17,9 @@ print(modelo.get_params())
 # Paciente 2: mayor, enfermo probable
 # Paciente 3: intermedio
 pacientes = [
-    [45, 1, 2, 120, 200, 0, 1, 160, 0, 1.2, 2, 0, 3],   # paciente 1
+    [55, 1, 2, 120, 200, 0, 1, 180, 0, 1.2, 2, 0, 3],   # paciente 1
     [65, 1, 4, 150, 280, 1, 2, 140, 1, 2.5, 3, 2, 7],   # paciente 2
-    [55, 0, 3, 130, 240, 0, 1, 155, 0, 1.8, 2, 1, 6]    # paciente 3
+    [56, 0, 3, 130, 240, 0, 1, 205, 0, 1.8, 2, 1, 6]    # paciente 3
 ]
 
 nombres = ["Paciente 1", "Paciente 2", "Paciente 3"]
