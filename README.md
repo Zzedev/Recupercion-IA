@@ -26,6 +26,33 @@ https://archive.ics.uci.edu/dataset/45/heart+disease
 
  Esta informacion se carga por medio de una libreria existente que aloja la base de datos. no fue necesario utilizar el csv.
 
+ 
+
+### El archivo heart.py demuestra como importar la informacion de la
+
+
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+
+from ucimlrepo import fetch_ucirepo
+
+# fetch dataset
+heart_disease = fetch_ucirepo(id=45)
+
+# data (en pandas dataframes)
+X = heart_disease.data.features
+y = heart_disease.data.targets
+
+data = pd.concat([X, y], axis=1)
+data.head()
+
+data.info()
+     
+data.describe()
+
  ## Estructura del proyecto
 
 | Archivo | Qué hace |
