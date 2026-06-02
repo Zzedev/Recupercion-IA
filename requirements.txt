@@ -5,6 +5,8 @@ scikit-learn
 joblib
 ucimlrepo
 
+#Instalacion en un solo comando:pip install pandas matplotlib seaborn scikit-learn joblib   
+
 #referencias de sitios utilizados
 #https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPClassifier.html
 #https://github.com/littleraj30/Heart-Disease-EDA-Model/blob/master/eda-model-building-in-depth-on-heart-disease.ipynb
