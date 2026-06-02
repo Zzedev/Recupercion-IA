@@ -20,3 +20,11 @@ data.head()
 data.info()
      
 data.describe()
+
+print("Number of missing values in each column:")
+print(data.isnull().sum())
+# Pruebas de carga y representacion de graficas
+plt.title('Distribution of Target Variable')
+plt.xlabel('Heart Disease Presence (0 = No, 1 = Yes)')
+plt.ylabel('Count')
+plt.show()
